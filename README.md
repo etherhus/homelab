@@ -4,7 +4,7 @@ My learning notes and exercises
 
 ## Structure
 
-- `journal/`: study log (first sessions as `dayNN.md`, then weekly entries)
+- `journal/`: study log
 - `notes/`: cheatsheets and topic notes 
 - `scripts/`: small Python scripts from exercises
 - Larger projects live in separate repositories (linked below when ready)
