@@ -39,6 +39,6 @@ if pref >= 31:
     print("Formula for usable hosts doesn't apply for /31 and /32")
 else:
     print(f"First usable host: {all_hosts[0]}")
-print(f"Last usable host: {all_hosts[-1]}")
-print(f"Usable hosts: {hosts_number}")
-print(f"Formula: {hosts_number}, library: {len(all_hosts)}, match: {hosts_number == len(all_hosts)}")
+    print(f"Last usable host: {all_hosts[-1]}")
+    print(f"Usable hosts: {hosts_number}")
+    print(f"Formula: {hosts_number}, library: {len(all_hosts)}, match: {hosts_number == len(all_hosts)}")
